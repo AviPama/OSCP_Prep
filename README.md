@@ -1,3 +1,4 @@
+**OSCP Prep Plan**
 | Phase | Weeks | Goal | Topics / Commands | Practice / Machines |
 |-------|--------|------------------------------|------------------------------|------------------------------|
 | Phase 1 | 1-2 | Become comfortable in Linux and networking | Linux: ls, cd, cat, grep, find, chmod, chown, curl, wget, tar, ssh, scp; Networking: TCP vs UDP, Ports, DNS, HTTP/HTTPS, SMB, SSH, FTP; Flow: Client -> Service -> Vulnerability -> Shell -> PrivEsc; Basic scripting: loops, requests, subprocess, file reading, regex | Install Kali Linux; Use terminal only; Navigate without GUI |
